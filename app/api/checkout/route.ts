@@ -2,11 +2,16 @@ import { NextResponse } from "next/server";
 import { site } from "@/site.config";
 import { stripe, currentTier } from "@/lib/pricing";
 import { getAccount } from "@/lib/access";
+import { accessReady } from "@/lib/auth";
 
 // Creates a Stripe Checkout at the current price on the ladder. No Stripe products needed.
 export async function POST() {
   if (!stripe) {
     return NextResponse.json({ error: "Stripe is not set up yet: add STRIPE_SECRET_KEY to your env." }, { status: 400 });
+  }
+  // Never take money before buyers can get their key.
+  if (!accessReady()) {
+    return NextResponse.json({ error: "Set ACCESS_SECRET in your env before you sell." }, { status: 400 });
   }
   const [tier, { user }] = await Promise.all([currentTier(), getAccount()]);
   const base = site.url.replace(/\/$/, "");
