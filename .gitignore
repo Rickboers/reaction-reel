@@ -1,0 +1,14 @@
+node_modules
+.next
+.env
+.env.local
+work/
+*.log
+.vercel
+next-env.d.ts
+.archive/
+.DS_Store
+
+# the pipeline to-do list: local paths and links that expire
+data/sources.json
+tsconfig.tsbuildinfo

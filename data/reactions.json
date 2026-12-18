@@ -1,0 +1,47 @@
+[
+  {
+    "id": "d0a478f4",
+    "name": "Jade",
+    "emotion": "surprise",
+    "preview": "/previews/d0a478f4.mp4",
+    "file": "d0a478f4.mp4",
+    "source": {
+      "url": "https://www.tiktok.com/@melixxaalexxxxxx/video/7638279766537293063",
+      "views": 24047612,
+      "author": "melixxaalexxxxxx",
+      "cover": "/thumbs/source-7638279766537293063.jpg"
+    },
+    "createdAt": "2026-12-18",
+    "poster": "/previews/d0a478f4.jpg"
+  },
+  {
+    "id": "fc0a88d7",
+    "name": "Ava",
+    "emotion": "laugh",
+    "preview": "/previews/fc0a88d7.mp4",
+    "file": "fc0a88d7.mp4",
+    "source": {
+      "url": "https://www.tiktok.com/@kpopacervo/video/7603041931341368583",
+      "views": 1081662,
+      "author": "kpopacervo",
+      "cover": "/thumbs/source-7603041931341368583.jpg"
+    },
+    "createdAt": "2026-12-18",
+    "poster": "/previews/fc0a88d7.jpg"
+  },
+  {
+    "id": "565f1426",
+    "name": "Lena",
+    "emotion": "surprise",
+    "preview": "/previews/565f1426.mp4",
+    "file": "565f1426.mp4",
+    "source": {
+      "url": "https://www.tiktok.com/@mssethi.ss/video/7664356731694222622",
+      "views": 3747982,
+      "author": "mssethi.ss",
+      "cover": "/thumbs/source-7664356731694222622.jpg"
+    },
+    "createdAt": "2026-12-18",
+    "poster": "/previews/565f1426.jpg"
+  }
+]

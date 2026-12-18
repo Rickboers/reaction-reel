@@ -1,0 +1,30 @@
+{
+  "name": "reaction-reel",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "find:reactions": "node scripts/find-reactions.mjs",
+    "find:viral": "node scripts/find-viral.mjs",
+    "download": "node scripts/download.mjs",
+    "remake": "node scripts/remake.mjs",
+    "pipeline": "node scripts/find-reactions.mjs && node scripts/download.mjs && node scripts/remake.mjs"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.120.1",
+    "next": "^16.5.2",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "stripe": "^23.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "typescript": "^5"
+  }
+}
