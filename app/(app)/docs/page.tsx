@@ -35,19 +35,19 @@ export default function Docs() {
       </table>
       <Code title="Answer">{`[
   {
-    "id": "565f1426",
-    "name": "Lena",
+    "id": "d0a478f4",
+    "name": "Jade",
     "emotion": "surprise",
-    "preview": "${base}/previews/565f1426.mp4",
-    "download": "${base}/api/download/565f1426",
-    "source": { "url": "https://www.tiktok.com/...", "views": 3747982, "author": "..." }
+    "preview": "${base}/previews/d0a478f4.mp4",
+    "download": "${base}/api/download/d0a478f4",
+    "source": { "url": "https://www.tiktok.com/...", "views": 24047612, "author": "..." }
   }
 ]`}</Code>
 
       <h2 id="download">Download one</h2>
       <p><code>GET /api/download/ID</code> gives you the full-size mp4.</p>
       <Code title="curl">{`curl -L -H "Authorization: Bearer $REACTIONS_API_KEY" \\
-  -o reaction.mp4 "${base}/api/download/565f1426"`}</Code>
+  -o reaction.mp4 "${base}/api/download/d0a478f4"`}</Code>
 
       <h2 id="errors">Errors</h2>
       <table>

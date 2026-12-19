@@ -1,6 +1,7 @@
 // Step 3: remake each downloaded reaction with a new, made-up AI person (OpenRouter video models).
 // Usage: npm run remake -- --limit 1
 //        npm run remake -- --id 7664356731694222622   (one clip you picked from work/sources/)
+//        add --person Leo to choose who plays it (names are in the list below)
 //   REMAKE_MODE=fresh (default): an AI describes the viral reaction, then a video model films it again from text.
 //   REMAKE_MODE=edit: the source clip goes to the model and the person is swapped (model needs "edit" support).
 import fs from "node:fs";
@@ -55,7 +56,7 @@ for (const s of todo) {
     console.log(`Stopping: next clip would pass MAX_SPEND_USD ($${maxSpend}).`);
     break;
   }
-  const [name, look] = people[Math.floor(Math.random() * people.length)];
+  const [name, look] = people.find(([n]) => n === a.person) || people[Math.floor(Math.random() * people.length)];
   const d = await describeImage(
     path.join(root, s.frame),
     `These are 4 moments, left to right, from the first seconds of a viral TikTok reaction video. Describe the reaction so it can be filmed again with a different person.

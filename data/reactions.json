@@ -30,18 +30,63 @@
     "poster": "/previews/fc0a88d7.jpg"
   },
   {
-    "id": "565f1426",
-    "name": "Lena",
-    "emotion": "surprise",
-    "preview": "/previews/565f1426.mp4",
-    "file": "565f1426.mp4",
+    "id": "8e820e30",
+    "name": "Sam",
+    "emotion": "confused",
+    "preview": "/previews/8e820e30.mp4",
+    "poster": "/previews/8e820e30.jpg",
+    "file": "8e820e30.mp4",
     "source": {
-      "url": "https://www.tiktok.com/@mssethi.ss/video/7664356731694222622",
-      "views": 3747982,
-      "author": "mssethi.ss",
-      "cover": "/thumbs/source-7664356731694222622.jpg"
+      "url": "https://www.tiktok.com/@i_am_tjan/video/7471667529337834758",
+      "views": 5175232,
+      "author": "i_am_tjan",
+      "cover": "/thumbs/source-7471667529337834758.jpg"
     },
-    "createdAt": "2026-12-18",
-    "poster": "/previews/565f1426.jpg"
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "f6bf10a0",
+    "name": "Nora",
+    "emotion": "laugh",
+    "preview": "/previews/f6bf10a0.mp4",
+    "poster": "/previews/f6bf10a0.jpg",
+    "file": "f6bf10a0.mp4",
+    "source": {
+      "url": "https://www.tiktok.com/@__glitt3rclitt3r__/video/7530120851350375694",
+      "views": 1293506,
+      "author": "__glitt3rclitt3r__",
+      "cover": "/thumbs/source-7530120851350375694.jpg"
+    },
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "6b4c3e47",
+    "name": "Zoe",
+    "emotion": "annoyed",
+    "preview": "/previews/6b4c3e47.mp4",
+    "poster": "/previews/6b4c3e47.jpg",
+    "file": "6b4c3e47.mp4",
+    "source": {
+      "url": "https://www.tiktok.com/@niyafilmsss/video/7672821774693829919",
+      "views": 497694,
+      "author": "niyafilmsss",
+      "cover": "/thumbs/source-7672821774693829919.jpg"
+    },
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "2b6d4b42",
+    "name": "Maya",
+    "emotion": "annoyed",
+    "preview": "/previews/2b6d4b42.mp4",
+    "poster": "/previews/2b6d4b42.jpg",
+    "file": "2b6d4b42.mp4",
+    "source": {
+      "url": "https://www.tiktok.com/@fatstinkycrotchgoblin0/video/7687968128264834317",
+      "views": 1572148,
+      "author": "fatstinkycrotchgoblin0",
+      "cover": "/thumbs/source-7687968128264834317.jpg"
+    },
+    "createdAt": "2026-12-19"
   }
 ]

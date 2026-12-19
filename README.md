@@ -28,7 +28,7 @@ Everything you'd want to change is in two files: `.env.local` (keys) and `site.c
 | [TikHub](https://tikhub.io) API token | searches TikTok for viral reactions and app videos | about $0.001 per search |
 | [OpenRouter](https://openrouter.ai/keys) API key | describes each reaction and makes the new AI clip | about $0.25 to $1 per clip |
 | [Stripe](https://dashboard.stripe.com/apikeys) secret key | takes the payments | 2.9% + 30¢ per sale |
-| [Vercel](https://vercel.com) account | hosts the site | free to start |
+| [Vercel](https://vercel.com) account | hosts the site | [their plans](https://vercel.com/pricing) |
 
 Mac: `brew install node yt-dlp ffmpeg`
 
@@ -57,6 +57,8 @@ npm run download -- --limit 5
 #    remake one by its TikTok id, or the next 5 (stops at MAX_SPEND_USD)
 npm run remake -- --id 7664356731694222622
 npm run remake -- --limit 5
+#    choose who plays it with --person (names are at the top of scripts/remake.mjs)
+npm run remake -- --id 7664356731694222622 --person Leo
 
 # fill Discover with viral app videos + hooks
 npm run find:viral -- --keyword "this app" --min-views 500000
