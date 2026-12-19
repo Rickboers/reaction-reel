@@ -71,6 +71,8 @@ What happens in step 3:
 
 Pick any model from https://openrouter.ai/api/v1/videos/models with `VIDEO_MODEL`. `alibaba/happywan` at 480p costs about $0.05 per second.
 
+Cheaper option: [fal](https://fal.ai/models/alibaba/happy-wan/text-to-video) sells the same model at half price until 14 January 2027, so about $0.13 for a 5-second 480p clip instead of $0.25 (checked 19 December 2026). [H3 Max Turbo](https://fal.ai/models/minimax/h3-max-turbo/text-to-video) costs about $0.13 too, with no end date. The scripts only call OpenRouter for now, so `scripts/remake.mjs` needs a small change first. Not tested yet.
+
 Results land in:
 
 - `media/full/` full-size files (private, only buyers can download)
